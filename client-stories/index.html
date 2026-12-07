@@ -1,0 +1,29 @@
+---
+layout: default
+title: "The Client Stories | Tasker & Shaw"
+description: "Real clients, individual style and the stories behind the tailoring we create at Tasker & Shaw."
+permalink: /client-stories/
+---
+<link rel="stylesheet" href="{{ '/assets/css/client-stories.css?v=1' | relative_url }}">
+<section class="intro shell">
+<div class="intro-title-wrap"><span class="intro-rule"></span><h1>THE CLIENT STORIES</h1><span class="intro-rule"></span></div>
+<h2>Real people. Individual style. Exceptional tailoring.</h2>
+<p>Every garment has a story. Discover the people, occasions and personal details behind the tailoring we create at Tasker &amp; Shaw.</p>
+</section>
+<section class="cs-list shell">
+{% assign stories = site.pages | where: "client_story", true | sort: "date" | reverse %}
+{% for story in stories %}
+<article class="card">
+<a class="card-image" href="{{ story.url | relative_url }}"><img src="{{ story.image | relative_url }}" alt="{{ story.image_alt | escape }}"></a>
+<div class="card-body">
+<div class="eyebrow">{{ story.category | escape }}</div>
+<div class="card-date">{{ story.date | date: "%-d %B %Y" }}</div>
+<h2><a href="{{ story.url | relative_url }}">{{ story.title | escape }}</a></h2>
+<p>{{ story.description | escape }}</p>
+{% if story.photographer %}<div class="cs-credit">Photography: {{ story.photographer | escape }}</div>{% endif %}
+<a class="read-more" href="{{ story.url | relative_url }}">Read their story</a>
+</div></article>
+{% else %}
+<p>Our Client Stories are on their way.</p>
+{% endfor %}
+</section>

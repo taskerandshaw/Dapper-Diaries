@@ -1,0 +1,21 @@
+---
+layout: default
+---
+<link rel="stylesheet" href="{{ '/assets/css/client-stories.css?v=1' | relative_url }}">
+<article class="article shell cs-story">
+<a class="cs-back" href="{{ '/client-stories/' | relative_url }}">← All Client Stories</a>
+<header class="article-header">
+<div class="eyebrow">{{ page.category }}</div>
+<h1>{{ page.title | escape }}</h1>
+<p class="standfirst">{{ page.description | escape }}</p>
+<div class="meta">{{ page.date | date: "%-d %B %Y" }}</div>
+</header>
+<div class="article-body">{{ content }}</div>
+{% if page.photographer %}<p class="cs-credit">Photography: {{ page.photographer | escape }}</p>{% endif %}
+<aside class="article-cta">
+<h2>Create your own story</h2>
+<p>Your wedding attire should be as individual as your wedding itself. From your first choice of cloth to the smallest detail on your shoes, we can help you create an entire wedding ensemble that is unmistakably yours.</p>
+<p>Arrange a private tailoring consultation in Carlisle, Newcastle or London, or let our nationwide Travelling Tailor service come to you.</p>
+<a class="button" href="https://taskershaw.setmore.com/" target="_top" rel="noopener">Book your private consultation</a>
+</aside>
+</article>

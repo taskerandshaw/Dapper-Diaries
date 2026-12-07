@@ -11,10 +11,10 @@ layout: default
 <div class="meta">{{ page.date | date: "%-d %B %Y" }}</div>
 </header>
 <div class="article-body">{{ content }}</div>
-{% if page.photographer %}<p class="cs-credit">Photography: {{ page.photographer | escape }}</p>{% endif %}
+{% if page.photographer %}<p class="cs-credit">{% if page.wedding_photography %}Wedding photography{% else %}Photography{% endif %}: {{ page.photographer | escape }}</p>{% endif %}
 <aside class="article-cta">
 <h2>Create your own story</h2>
-<p>Your wedding attire should be as individual as your wedding itself. From your first choice of cloth to the smallest detail on your shoes, we can help you create an entire wedding ensemble that is unmistakably yours.</p>
+{% if page.cta_intro %}<p>{{ page.cta_intro | escape }}</p>{% else %}<p>Your wedding attire should be as individual as your wedding itself. From your first choice of cloth to the smallest detail on your shoes, we can help you create an entire wedding ensemble that is unmistakably yours.</p>{% endif %}
 <p>Arrange a private tailoring consultation in Carlisle, Newcastle or London, or let our nationwide Travelling Tailor service come to you.</p>
 <a class="button" href="https://taskershaw.setmore.com/" target="_top" rel="noopener">Book your private consultation</a>
 </aside>

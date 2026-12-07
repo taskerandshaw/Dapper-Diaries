@@ -1,0 +1,29 @@
+/* Client Stories, scoped separately from Dapper Diaries */
+.cs-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;padding-bottom:55px}
+.cs-list .card{flex-direction:row;min-height:330px}
+.cs-list .card-image{width:43%;flex:0 0 43%;aspect-ratio:auto}
+.cs-list .card-image img{object-position:center 40%}
+.cs-list .card:only-child{grid-column:1/-1;width:min(850px,100%);justify-self:center}
+.cs-list .card-body{justify-content:center}
+.cs-list .card h2{font-size:30px}
+.cs-credit{font:400 11px/1.5 Arial,sans-serif;color:var(--muted);margin:12px 0;text-align:center}
+.cs-list .cs-credit{color:#e1d6c0;text-align:left;margin:0 0 14px}
+.cs-story{max-width:1000px;padding:42px 0 55px}
+.cs-story .article-header{margin:0 auto 32px;max-width:850px}
+.cs-story .article-body{max-width:800px;margin:auto}
+.cs-split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:38px;align-items:center;margin:35px 0}
+.cs-split figure{margin:0}
+.cs-split img{width:100%;height:auto}
+.cs-split h2:first-child{margin-top:0}
+.cs-story .cs-quote{background:var(--navy);color:#f4dfae;padding:38px 34px;text-align:center;border:1px solid var(--gold);margin:36px 0;font-size:26px}
+.cs-quote cite{display:block;font:600 11px/1.5 Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;margin-top:18px;color:#fff}
+.cs-details{background:var(--paper);border:1px solid var(--line);padding:25px;margin:35px 0}
+.cs-details h2{margin:0 0 18px!important}
+.cs-details dl{margin:0}
+.cs-details dl div{display:grid;grid-template-columns:1fr 2fr;gap:14px;padding:9px 0;border-top:1px solid var(--line);font:400 15px/1.5 Arial,sans-serif}
+.cs-details dt{font-weight:600;color:var(--navy)}
+.cs-details dd{margin:0}
+.cs-closing{margin:32px auto 0;max-width:620px}
+.cs-closing img{width:100%}
+.cs-back{display:inline-block;color:var(--navy);font:600 12px/1.5 Arial,sans-serif;text-decoration:underline;text-underline-offset:4px;margin-bottom:26px}
+@media(max-width:760px){.cs-list{grid-template-columns:1fr}.cs-list .card{flex-direction:column}.cs-list .card-image{width:100%;flex:auto;aspect-ratio:3/4}.cs-split{grid-template-columns:1fr;gap:18px}.cs-story{padding-top:28px}.cs-story .cs-quote{padding:25px 18px;font-size:22px}.cs-details{padding:18px}.cs-details dl div{grid-template-columns:1fr;gap:3px}.cs-list .card h2{font-size:25px}}
